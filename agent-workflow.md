@@ -150,6 +150,13 @@ Rules:
 
 ## Documentation And Changelog
 
+README maintenance:
+- If a project has no `README.md`, create one when making the first meaningful project change.
+- If a project already has a `README.md`, keep it updated whenever setup, commands, features, deployment, data contracts, tests, or operational behavior changes.
+- Match the repository's existing README style when one exists.
+- When creating a new README, prefer a practical project-doc structure: project title, concise overview, feature summary, tech stack, local development, available commands, deployment notes, data or architecture notes, testing coverage, and changelog/release notes when applicable.
+- Keep README content user-facing and operationally useful; avoid dumping internal reasoning or implementation trivia.
+
 Update documentation when:
 - Setup, commands, environment variables, deployment steps, or migrations change.
 - User-facing behavior changes.

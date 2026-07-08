@@ -9,6 +9,7 @@ The main file is [`agent-workflow.md`](agent-workflow.md). It covers:
 - Schema and migration safety.
 - Code style and UI guidance.
 - Git safety.
+- Automatic README maintenance.
 - Documentation, deployment, and handoff rules.
 
 ## Use With Codex
